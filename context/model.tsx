@@ -33,10 +33,9 @@ const Context = React.createContext<ModelContextProps>({
 })
 
 const SAMPLE_REMOTE_MODEL = "https://raw.githubusercontent.com/KhronosGroup/glTF-Sample-Assets/main/Models/Duck/glTF-Binary/Duck.glb";
-const LOCALMODEL = "/human.glb";
 
 export const ModelProvider: React.FC<React.PropsWithChildren> = ({ children }) => {
-    const [modelUrl, setModelUrl] = React.useState<string>(LOCALMODEL);
+    const [modelUrl, setModelUrl] = React.useState<string>(SAMPLE_REMOTE_MODEL);
     const [accentColor, setAccentColor] = React.useState<string>("#ec4899");
     const [autoRotate, setAutoRotate] = React.useState<boolean>(true);
     const [scale, setScale] = React.useState(1.05);
